@@ -39,10 +39,10 @@ echo Welcome
 <details>
 <summary>4. What type of command is <b>git</b>?</summary>
 
-</br>To determine the type of a command, we use the `type` command. It tells us which of the four possibilities is the correct one.
+</br>To determine the type of a command, we use the `type` command with its `-t` option. It tells us which of the four possibilities is the correct one.
 
 ```bash
-type git
+type -t git
 ```
 
 In this case the answer  is `file` since `git` is a binary executable ( a `.exe` in Windows) stored on the disk.

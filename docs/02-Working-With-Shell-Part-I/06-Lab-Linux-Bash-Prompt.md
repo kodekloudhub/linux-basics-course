@@ -18,10 +18,10 @@ echo $SHELL
 
 <br>Bob's password is `caleston123`
 
-**Note**: - Normal users can not execute the high-level tasks so add `sudo` before the command. `sudo` will ask for the logged in user's password, i.e. Bob's
+**Note**: - Users can change their own login shell without `sudo`. `chsh` will ask for the user's own password, i.e. Bob's
 
 ```bash
-sudo chsh -s /bin/sh bob
+chsh -s /bin/sh
 ```
 
 </details>
@@ -38,7 +38,14 @@ echo $TERM
 </details>
 
 <details>
-<summary>4. Create a new environment variable called <b>PROJECT=MERCURY</b> and make it persistent by adding the variable to the <b>~/.profile</b> file.</summary>
+<summary>4. Information only</summary>
+
+</br>This explains how to use `~/.profile` to make variables and aliases persistent. Read it, then press `Ok`.
+
+</details>
+
+<details>
+<summary>5. Create a new environment variable called <b>PROJECT=MERCURY</b> and make it persistent by adding the variable to the <b>~/.profile</b> file.</summary>
 
 </br>Here we make use of `echo` to print something, and the append redirection operator `>>` to print the string to the end of the indicated file.
 
@@ -49,7 +56,7 @@ echo "export PROJECT=MERCURY" >> ~/.profile
 </details>
 
 <details>
-<summary>5. Which of the following directories is not part of the PATH variable?</summary>
+<summary>6. Which of the following directories is not part of the PATH variable?</summary>
 
 </br>For this we need to examine the PATH environment variable. The path is a list of directories separated by `:`. Three of the four options in the question will be in this result.
 
@@ -68,7 +75,7 @@ echo $PATH | tr ':' '\n'
 </details>
 
 <details>
-<summary>6. Set an alias called <b>up</b> for the command <b>uptime</b> and make it persistent by adding to <b>~/.profile</b> file.</summary>
+<summary>7. Set an alias called <b>up</b> for the command <b>uptime</b> and make it persistent by adding to <b>~/.profile</b> file.</summary>
 
 </br>To create the alias, we would run `alias up=uptime`, however the question asks for it to be persistent, i.e. will be there every time Bob logs in, so we echo it to the end of his profile file with the `>>` operator.
 
@@ -79,7 +86,7 @@ echo alias up=uptime >> ~/.profile
 </details>
 
 <details>
-<summary>7. Update Bob's prompt so that it displays the date as per the format below:<br>Example: <b>[Wed Apr 22]bob@caleston-lp10:~$</b><br>Make sure the change is made persistent.</summary>
+<summary>8. Update Bob's prompt so that it displays the date as per the format below:<br>Example: <b>[Wed Apr 22]bob@caleston-lp10:~$</b><br>Make sure the change is made persistent.</summary>
 </br>
 
 1. Change the current prompt
