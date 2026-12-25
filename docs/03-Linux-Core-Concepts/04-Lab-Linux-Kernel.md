@@ -1,6 +1,6 @@
 # Lab - Linux Kernel
 
-- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/19296611-5fb9-4e5d-a926-d157d3f3c3db/lesson/bca1c95e-cb1a-402d-9da7-cc3e8623b67a)
 
 To check the exact kernel version that is running in this system. 
 ```

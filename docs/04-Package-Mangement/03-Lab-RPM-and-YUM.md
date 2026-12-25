@@ -1,6 +1,6 @@
 # Lab - RPM and YUM
 
-- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/7ced7d44-760f-47a8-a9bc-69971bb0ca17/lesson/56820ab6-afbf-40e9-99bd-ff9788606352)
 
 Which package managers would you use on centos machine
 ```

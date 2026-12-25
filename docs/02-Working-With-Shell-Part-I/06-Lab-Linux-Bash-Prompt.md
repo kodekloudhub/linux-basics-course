@@ -1,6 +1,6 @@
 # Lab - Linux Bash Prompt
 
-- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/267dec49-c3e9-4627-b7f8-9bf9aa834e53/lesson/001921ff-84aa-41b4-9964-fac421eb0235)
 
 <details>
 <summary>1. What is the default shell for <b>Bob</b>?</summary>

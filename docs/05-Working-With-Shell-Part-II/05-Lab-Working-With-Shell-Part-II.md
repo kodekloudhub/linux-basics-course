@@ -1,6 +1,6 @@
 # Lab - Working With Shell Part - II
 
-- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/8587333b-3a93-4eb5-8d3f-13c4a3435d1b/lesson/21373a62-f99f-4f15-82be-563ed55f5830)
 
 Create a tarball of the directory called **`python`** and compress it using **`gzip`**. The compressed tar file should be available at **`/home/bob/python.tar.gz`**
 ```

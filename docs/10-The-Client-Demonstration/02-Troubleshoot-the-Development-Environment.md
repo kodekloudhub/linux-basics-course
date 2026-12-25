@@ -1,6 +1,6 @@
 # Troubleshoot the Development Environment
 
-[Troubleshoot](https://app.kodekloud.com/course/the-linux-basics-course) the Development Environment
+[Troubleshoot](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/c7cd22df-1e91-4206-8802-3a3f94f2d192/lesson/10346dfe-ac53-4f07-8c13-5e74a923775f) the Development Environment
 
 
 1. Information only
@@ -145,7 +145,7 @@
     Edit the file that was returned by the above
 
     ```bash
-    vi ./mercury/settings.py
+    sudo vi ./mercury/settings.py
     ```
 
     Scroll down to `DATABASES = {` and beneath this set the correct host and port. Save and exit.

@@ -14,7 +14,7 @@ The course notes are kept on our Notes site:
 
 ## Lab solutions
 
-Try each lab yourself first, then use these pages if you get stuck. The labs are updated from time to time, so some questions may differ from what you see here.
+Try each lab yourself first, then use these pages if you get stuck. Each page links to its lab. The labs are updated from time to time, so some questions may differ from what you see here.
 
 * Working with Shell - I
   * [Working with the Shell](docs/02-Working-With-Shell-Part-I/04-lab-working-with-shell.md)
@@ -31,7 +31,25 @@ Try each lab yourself first, then use these pages if you get stuck. The labs are
 * The Client Demonstration
   * [Final Troubleshooting Scenario](docs/10-The-Client-Demonstration/02-Troubleshoot-the-Development-Environment.md)
 
-There are no solutions here for the other labs.
+### Labs without solutions here
+
+There are no solutions in this repository for these labs:
+
+* Networking
+  * [DNS](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/beae84be-64d2-41b6-b807-575f4107dfc9/lesson/28adbe34-cbaa-4d01-86f3-3489e850f924)
+  * [Network Basics](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/beae84be-64d2-41b6-b807-575f4107dfc9/lesson/3441cb4f-d69b-44da-a9ff-262e5d6903dc)
+* Security and File Permissions
+  * [Account Management](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/d7c84426-04c7-43d7-b406-06056ccdbdbe)
+  * [Permissions and Ownership](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/06e279d2-e02d-4da7-b000-907146c57a91)
+  * [SSH and SCP](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/7081919d-0761-4d44-b3c7-77fc55af349a)
+  * [IPTABLES](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/d835b38b-75b7-4b75-b584-27730770db75)
+  * [Cronjob](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/26ebbe33-1bea-489e-b5e5-2101d0664ad1)
+* Service management with SYSTEMD
+  * [systemd services](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/35ba7692-62b1-429d-87e3-74ac7cc25061/lesson/cc017c40-50fc-4bb3-b33d-af5921946d1a)
+* Storage in Linux
+  * [Partitions](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/e0021af2-9983-4bde-97a2-29255d3ea1da/lesson/a8c5c495-6933-40ff-9770-7efc3328aec3)
+  * [Filesystems](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/e0021af2-9983-4bde-97a2-29255d3ea1da/lesson/0d1a931c-685b-4ae8-be1e-7570902c075a)
+  * [LVM](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/e0021af2-9983-4bde-97a2-29255d3ea1da/lesson/9ad4d3e7-ea1a-4773-846b-8f7e36cdb4b9)
 
 ## Certification
 
