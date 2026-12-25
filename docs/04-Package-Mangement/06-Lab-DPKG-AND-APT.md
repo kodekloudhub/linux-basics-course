@@ -1,6 +1,6 @@
 # Lab - DPKG and APT
 
-- Access Hands-On Labs here [Hands-On Labs](https://kodekloud.com/topic/lab-dpkg-and-apt-2/)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
 
 Package managers that you use on a debian based distro
 ```

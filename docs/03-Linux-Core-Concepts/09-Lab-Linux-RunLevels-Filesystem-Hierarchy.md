@@ -1,6 +1,6 @@
 # Lab - Linux Runlevels and Filesystem Hierarchy 
      
-- Access Hands-On Labs here [Hands-On Labs](https://kodekloud.com/topic/lab-linux-kernel-modules-boot-and-filetypes/)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
 
 To run commands that need **`sudo`**(super-user) privilages. Run **`sudo`**
 ```

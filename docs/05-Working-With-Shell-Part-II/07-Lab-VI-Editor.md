@@ -1,6 +1,6 @@
 # Lab - VI Editor
 
-- Access Hands-On Labs here [Hands-On Labs](https://kodekloud.com/topic/lab-vi-editor-3/)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
 
 Go to **`insert mode`**
 ```

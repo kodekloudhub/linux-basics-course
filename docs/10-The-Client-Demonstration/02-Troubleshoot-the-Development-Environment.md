@@ -1,6 +1,6 @@
 # Troubleshoot the Development Environment
 
-[Troubleshoot](https://kodekloud.com/topic/lab-troubleshoot-the-development-environment/) the Development Environment
+[Troubleshoot](https://app.kodekloud.com/course/the-linux-basics-course) the Development Environment
 
 
 1. Information only
@@ -69,10 +69,10 @@
     Don't exit from the ssh session just yet. We need to remain on `devdb01`
     </details>
 1.  <details>
-    <summary>Add an entry <code>host all all 0.0.0.0/0</code> md5 to the end of the file <code>/etc/postgresql/10/main/pg_hba.conf</code> on the DB server.</br>This will allow the web application to connect to the DB.</summary>
+    <summary>Add an entry <code>host all all 0.0.0.0/0</code> md5 to the end of the file <code>/etc/postgresql/16/main/pg_hba.conf</code> on the DB server.</br>This will allow the web application to connect to the DB.</summary>
 
     ```bash
-    sudo vi /etc/postgresql/10/main/pg_hba.conf
+    sudo vi /etc/postgresql/16/main/pg_hba.conf
     ```
 
     Make the change as directed, save and exit `vi`.
@@ -160,8 +160,6 @@
     sudo chown -R mercury /opt/caleston-code
     ```
 
-    Note that sometimes this step is marked incorrect even though it *is* correct! Ignore this and move on. It has been reported to the lab team.
-
     </details>
 1.  <details>
     <summary>Great! Everything should now be in order to restart the application.</summary>
@@ -203,7 +201,7 @@
     1. Run as user `mercury`.
     1. Set description: `Project Mercury Web Application`.
 
-    Here we have to create a [systemd unit file](https://kodekloud.com/topic/creating-a-systemd-service/) to make the Python app be runnable as a service.
+    Here we have to create a [systemd unit file](https://notes.kodekloud.com/docs/Learning-Linux-Basics-Course-Labs/Service-management-with-SYSTEMD/Creating-a-SYSTEMD-Service/page) to make the Python app be runnable as a service.
 
     First quit the running webapp by pressing `CTRL-C`
 

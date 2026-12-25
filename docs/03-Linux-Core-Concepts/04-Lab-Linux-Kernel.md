@@ -1,6 +1,6 @@
 # Lab - Linux Kernel
 
-- Access Hands-On Labs here [Hands-On Labs](https://kodekloud.com/topic/lab-linux-kernel-lsmod-insmod-modprobe-uname/)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
 
 To check the exact kernel version that is running in this system. 
 ```

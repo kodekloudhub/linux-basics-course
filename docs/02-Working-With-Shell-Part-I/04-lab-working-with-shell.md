@@ -1,6 +1,6 @@
 # Lab - Working with shell
 
-Access Hands-On Labs here [Hands-On-Labs](https://kodekloud.com/topic/lab-working-with-the-shell/)
+Access Hands-On Labs here [Hands-On-Labs](https://app.kodekloud.com/course/the-linux-basics-course)
 
 
 <details>

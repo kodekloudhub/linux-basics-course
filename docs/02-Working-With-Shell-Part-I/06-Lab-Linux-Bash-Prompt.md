@@ -1,6 +1,6 @@
 # Lab - Linux Bash Prompt
 
-- Access Hands-On Labs here [Hands-On Labs](https://kodekloud.com/topic/lab-linux-bash-prompt/)
+- Access Hands-On Labs here [Hands-On Labs](https://app.kodekloud.com/course/the-linux-basics-course)
 
 <details>
 <summary>1. What is the default shell for <b>Bob</b>?</summary>
@@ -63,14 +63,14 @@ To make it more legible, we could pipe this through the `tr` command to see one 
 echo $PATH | tr ':' '\n'
 ```
 
-`tr` short for "translate" - we have translated all `:` to carriage returns (`\n`)
+`tr` short for "translate" - we have translated all `:` to newlines (`\n`)
 
 </details>
 
 <details>
 <summary>6. Set an alias called <b>up</b> for the command <b>uptime</b> and make it persistent by adding to <b>~/.profile</b> file.</summary>
 
-</br>To create the alias, we would run `alias up-uptime`, however the question asks for it to be persistent, i.e. will be there every time Bob logs in, so we echo it to the end of his profile file with the `>>` operator.
+</br>To create the alias, we would run `alias up=uptime`, however the question asks for it to be persistent, i.e. will be there every time Bob logs in, so we echo it to the end of his profile file with the `>>` operator.
 
 ```bash
 echo alias up=uptime >> ~/.profile
