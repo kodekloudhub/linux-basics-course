@@ -38,7 +38,7 @@
 1.  <details>
     <summary>Make sure that the directory is extracted in such a way that the path <code>/opt/caleston-code/mercuryProject/</code> exists on the <code>webserver</code>.</summary>
 
-    Nothing to do here. If you got Q4 right, then this will work too - press OK.
+    Nothing to do here. If you got Q4 right, then this will work too - press `Check`.
 
     You can verify if you like:
 
@@ -69,7 +69,7 @@
     Don't exit from the ssh session just yet. We need to remain on `devdb01`
     </details>
 1.  <details>
-    <summary>Add an entry <code>host all all 0.0.0.0/0</code> md5 to the end of the file <code>/etc/postgresql/16/main/pg_hba.conf</code> on the DB server.</br>This will allow the web application to connect to the DB.</summary>
+    <summary>Add an entry <code>host all all 0.0.0.0/0 md5</code> to the end of the file <code>/etc/postgresql/16/main/pg_hba.conf</code> on the DB server.</br>This will allow the web application to connect to the DB.</summary>
 
     ```bash
     sudo vi /etc/postgresql/16/main/pg_hba.conf
@@ -116,7 +116,7 @@
 
     Note it dumps a stack trace on the screen, i.e. it crashed! Thus the answer is `No`.
 
-    Press `CRTL + C`
+    Press `CTRL + C`
 
     </details>
 1.  <details>
