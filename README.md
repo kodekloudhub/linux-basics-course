@@ -1,6 +1,6 @@
 # The Linux Basics Course
 
-This repository accompanies [The Linux Basics Course](https://app.kodekloud.com/course/the-linux-basics-course), which is available on KodeKloud. It contains solutions for some of the labs. Everything else you need is in the course and on our Notes site.
+This repository accompanies [The Linux Basics Course](https://app.kodekloud.com/course/the-linux-basics-course), which is available on KodeKloud. It contains solutions for the labs. Everything else you need is in the course and on our Notes site.
 
 ## Reporting problems
 
@@ -28,28 +28,23 @@ Try each lab yourself first, then use these pages if you get stuck. Each page li
 * Working with Shell - II
   * [Working with Shell II](docs/05-Working-With-Shell-Part-II/05-Lab-Working-With-Shell-Part-II.md)
   * [VI Editor](docs/05-Working-With-Shell-Part-II/07-Lab-VI-Editor.md)
+* Networking
+  * [DNS](docs/07-Networking/02-Lab-DNS.md)
+  * [Network Basics](docs/07-Networking/03-Lab-Network-Basics.md)
+* Security and File Permissions
+  * [Account Management](docs/06-Security-and-File-Permissions/04-Lab-Account-Management.md)
+  * [Permissions and Ownership](docs/06-Security-and-File-Permissions/05-Lab-Permissions-and-Ownership.md)
+  * [SSH and SCP](docs/06-Security-and-File-Permissions/06-Lab-SSH-and-SCP.md)
+  * [IPTABLES](docs/06-Security-and-File-Permissions/07-Lab-IPTABLES.md)
+  * [Cronjob](docs/06-Security-and-File-Permissions/08-Lab-Cronjob.md)
+* Service management with SYSTEMD
+  * [systemd services](docs/09-Service-management-with-SYSTEMD/02-Lab-Systemd-Services.md)
+* Storage in Linux
+  * [Partitions](docs/08-Storage-in-Linux/02-Lab-Partitions.md)
+  * [Filesystems](docs/08-Storage-in-Linux/03-Lab-Filesystems.md)
+  * [LVM](docs/08-Storage-in-Linux/05-Lab-LVM.md)
 * The Client Demonstration
   * [Final Troubleshooting Scenario](docs/10-The-Client-Demonstration/02-Troubleshoot-the-Development-Environment.md)
-
-### Labs without solutions here
-
-There are no solutions in this repository for these labs:
-
-* Networking
-  * [DNS](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/beae84be-64d2-41b6-b807-575f4107dfc9/lesson/28adbe34-cbaa-4d01-86f3-3489e850f924)
-  * [Network Basics](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/beae84be-64d2-41b6-b807-575f4107dfc9/lesson/3441cb4f-d69b-44da-a9ff-262e5d6903dc)
-* Security and File Permissions
-  * [Account Management](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/d7c84426-04c7-43d7-b406-06056ccdbdbe)
-  * [Permissions and Ownership](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/06e279d2-e02d-4da7-b000-907146c57a91)
-  * [SSH and SCP](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/7081919d-0761-4d44-b3c7-77fc55af349a)
-  * [IPTABLES](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/d835b38b-75b7-4b75-b584-27730770db75)
-  * [Cronjob](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/6c7e1a9b-9ecc-43c5-9dce-8031ab5d3fe2/lesson/26ebbe33-1bea-489e-b5e5-2101d0664ad1)
-* Service management with SYSTEMD
-  * [systemd services](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/35ba7692-62b1-429d-87e3-74ac7cc25061/lesson/cc017c40-50fc-4bb3-b33d-af5921946d1a)
-* Storage in Linux
-  * [Partitions](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/e0021af2-9983-4bde-97a2-29255d3ea1da/lesson/a8c5c495-6933-40ff-9770-7efc3328aec3)
-  * [Filesystems](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/e0021af2-9983-4bde-97a2-29255d3ea1da/lesson/0d1a931c-685b-4ae8-be1e-7570902c075a)
-  * [LVM](https://app.kodekloud.com/learn/course/the-linux-basics-course/module/e0021af2-9983-4bde-97a2-29255d3ea1da/lesson/9ad4d3e7-ea1a-4773-846b-8f7e36cdb4b9)
 
 ## Certification
 
